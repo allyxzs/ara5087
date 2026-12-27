@@ -1,0 +1,10 @@
+name: ara5087
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Illustrated Watercolour Chronicler — illustrated watercolour chronicler with timeline, milestones, notes and retrospective (ARA 5087, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5087:
+    main: src/main.cr
